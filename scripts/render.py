@@ -292,17 +292,26 @@ LANDING_TMPL = """<!doctype html>
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Arcade — Wake Thief and Logic Puzzles</title>
+<title>Arcade — Break a Leg!, Wake Thief and Logic Puzzles</title>
 <style>{css}</style>
 </head>
 <body>
 <div class="wrap">
   <header class="site">
     <h1>Arcade</h1>
-    <p class="lede">Chase falling stars in Wake Thief or settle in with a logic puzzle. No accounts, no ads, no tracking — just open and play.</p>
+    <p class="lede">Direct rooftop stunts in Break a Leg!, chase falling stars in Wake Thief or settle in with a logic puzzle. No accounts, no ads, no tracking — just open and play.</p>
   </header>
   <main>
     <div class="grid">
+      <div class="card">
+        <div class="thumb"><img src="break-a-leg.webp" width="568" height="320" style="width:100%;height:100%;object-fit:cover" alt="One punches Two across a rooftop at sunset"/></div>
+        <a class="title" href="https://brotatotes.github.io/break-a-leg-rooftop-stunts/">Break a Leg!</a>
+        <p class="tagline">Direct a five-shot monster movie. Swap the cast, call Action and send a flying fist through the skyline.</p>
+        <div class="actions">
+          <a href="https://brotatotes.github.io/break-a-leg-rooftop-stunts/">Play →</a>
+          <a href="https://brotatotes.github.io/break-a-leg-rooftop-stunts/about.html">About</a>
+        </div>
+      </div>
       <div class="card">
         <div class="thumb"><img src="wake-thief.webp" width="560" height="315" style="width:100%;height:100%;object-fit:cover" alt="A speedboat drawing a loop around seven stars"/></div>
         <a class="title" href="https://brotatotes.github.io/wake-thief/">Wake Thief</a>
