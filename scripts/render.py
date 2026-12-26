@@ -292,17 +292,26 @@ LANDING_TMPL = """<!doctype html>
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Arcade — The Cloakroom Waltz, Break a Leg!, Wake Thief and Logic Puzzles</title>
+<title>Arcade — Velvet Underfoot, The Cloakroom Waltz, Break a Leg!, Wake Thief and Logic Puzzles</title>
 <style>{css}</style>
 </head>
 <body>
 <div class="wrap">
   <header class="site">
     <h1>Arcade</h1>
-    <p class="lede">Solve The Cloakroom Waltz, direct rooftop stunts in Break a Leg!, chase falling stars in Wake Thief or settle in with a logic puzzle. No accounts, no ads, no tracking — just open and play.</p>
+    <p class="lede">Grow a garden in Velvet Underfoot, solve The Cloakroom Waltz, direct rooftop stunts in Break a Leg!, chase falling stars in Wake Thief or settle in with a logic puzzle. No accounts, no ads, no tracking — just open and play.</p>
   </header>
   <main>
     <div class="grid">
+      <div class="card">
+        <div class="thumb"><img src="velvet-underfoot.webp" width="800" height="450" style="width:100%;height:100%;object-fit:cover" alt="A lantern moth above the flower-lined tunnel to the family nest"/></div>
+        <a class="title" href="https://brotatotes.github.io/velvet-underfoot/">Velvet Underfoot</a>
+        <p class="tagline">Dig a shortcut. Watch the mice plant a garden on their way home.</p>
+        <div class="actions">
+          <a href="https://brotatotes.github.io/velvet-underfoot/">Play →</a>
+          <a href="https://brotatotes.github.io/velvet-underfoot/about.html">About</a>
+        </div>
+      </div>
       <div class="card">
         <div class="thumb"><img src="the-cloakroom-waltz.webp" width="960" height="540" style="width:100%;height:100%;object-fit:cover" alt="Two moths in striped and starry coats on the masquerade stage"/></div>
         <a class="title" href="https://brotatotes.github.io/the-cloakroom-waltz/">The Cloakroom Waltz</a>
