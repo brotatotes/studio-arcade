@@ -292,17 +292,26 @@ LANDING_TMPL = """<!doctype html>
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Arcade — Velvet Underfoot 2.0, Velvet Underfoot, The Cloakroom Waltz, Break a Leg!, Wake Thief and Logic Puzzles</title>
+<title>Arcade — Rindside, Velvet Underfoot 2.0, Velvet Underfoot, The Cloakroom Waltz, Break a Leg!, Wake Thief and Logic Puzzles</title>
 <style>{css}</style>
 </head>
 <body>
 <div class="wrap">
   <header class="site">
     <h1>Arcade</h1>
-    <p class="lede">Build a supper route in Velvet Underfoot 2.0, grow a garden in Velvet Underfoot, solve The Cloakroom Waltz, direct rooftop stunts in Break a Leg!, chase falling stars in Wake Thief or settle in with a logic puzzle. No accounts, no ads, no tracking — just open and play.</p>
+    <p class="lede">Play beetle sumo in Rindside, build a supper route in Velvet Underfoot 2.0, grow a garden in Velvet Underfoot, solve The Cloakroom Waltz, direct rooftop stunts in Break a Leg!, chase falling stars in Wake Thief or settle in with a logic puzzle. No accounts, no ads, no tracking — just open and play.</p>
   </header>
   <main>
     <div class="grid">
+      <div class="card">
+        <div class="thumb"><img src="rindside.webp" width="640" height="360" style="width:100%;height:100%;object-fit:cover" alt="Blue and Rocket line up a clash on an orange slice"/></div>
+        <a class="title" href="https://brotatotes.github.io/rindside-peel-crown/">Rindside</a>
+        <p class="tagline">Beetle sumo on sliced citrus. Dodge a charge or shove your rival off the rind.</p>
+        <div class="actions">
+          <a href="https://brotatotes.github.io/rindside-peel-crown/">Play →</a>
+          <a href="https://brotatotes.github.io/rindside-peel-crown/about.html">About</a>
+        </div>
+      </div>
       <div class="card">
         <div class="thumb"><img src="velvet-underfoot-2.webp" width="800" height="450" style="width:100%;height:100%;object-fit:cover" alt="A winged passenger above three kitchens and a gold supper route"/></div>
         <a class="title" href="https://brotatotes.github.io/velvet-underfoot-2/">Velvet Underfoot 2.0</a>
